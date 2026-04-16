@@ -1,0 +1,13 @@
+layoutparser
+insightface
+onnxruntime
+paddleocr
+flask
+ultralytics
+pytesseract
+faiss-cpu
+transformers
+easyocr
+sentence_transformers
+python-dotenv
+openai

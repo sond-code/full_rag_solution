@@ -22,7 +22,7 @@ for elem in ocr_compatible:
 
 
 
-model_path = '/Users/tarekradwan/Downloads/yolo-doclaynet.pt'
+model_path = 'yolo-doclaynet.pt'
 model = YOLO(model_path)
 
 os.makedirs('generated/images',exist_ok=True)
